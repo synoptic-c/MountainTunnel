@@ -1,7 +1,7 @@
 #pragma once
 #include<string_view>
 #include<string>
-#include<glad/glad.h>
+#include<glad/gl.h>
 #include<GLFW/glfw3.h>
 #include<glm/ext/vector_float2.hpp>
 #include<glm/ext/vector_int2.hpp>
@@ -13,10 +13,13 @@ namespace MountainTunnel
 	private:
 		GLFWwindow* _window;
 	public:
+		Window();
 		Window(int width, int height, std::string_view title);
 		~Window();
 		Window(const MountainTunnel::Window&) = delete;
 		MountainTunnel::Window& operator=(const MountainTunnel::Window&) = delete;
+		void CreateWindow(int width, int height, std::string_view title);
+		void DestroyWindow() const;
 		bool WindowShouldClose() const;
 		void PollEvents() const;
 		void SwapBuffers() const;

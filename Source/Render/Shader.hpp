@@ -3,7 +3,7 @@
 #include<string_view>
 #include<fstream>
 #include<sstream>
-#include<glad/glad.h>
+#include<glad/gl.h>
 #include<glm/ext/matrix_float4x4.hpp>
 #include<glm/ext/vector_float3.hpp>
 #include<glm/gtc/type_ptr.hpp>

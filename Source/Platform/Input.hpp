@@ -1,5 +1,5 @@
 #pragma once
-#include<glad/glad.h>
+#include<glad/gl.h>
 #include<glfw/glfw3.h>
 #include"Platform/Window.hpp"
 namespace MountainTunnel

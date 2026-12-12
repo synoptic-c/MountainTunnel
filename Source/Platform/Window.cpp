@@ -1,5 +1,17 @@
 #include"Window.hpp"
+MountainTunnel::Window::Window() : _window{}
+{
+
+}
 MountainTunnel::Window::Window(int width, int height, std::string_view title) : _window{}
+{
+	CreateWindow(width, height, title);
+}
+MountainTunnel::Window::~Window()
+{
+	DestroyWindow();
+}
+void MountainTunnel::Window::CreateWindow(int width, int height, std::string_view title)
 {
 	_window = glfwCreateWindow(width, height, std::string(title).c_str(), nullptr, nullptr);
 	if (!_window)
@@ -13,7 +25,7 @@ MountainTunnel::Window::Window(int width, int height, std::string_view title) : 
 		glViewport(0, 0, width, height);
 	});
 }
-MountainTunnel::Window::~Window()
+void MountainTunnel::Window::DestroyWindow() const
 {
 	if (_window)
 	{

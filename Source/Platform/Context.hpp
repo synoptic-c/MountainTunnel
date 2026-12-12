@@ -1,7 +1,8 @@
 #pragma once
-#include<glad/glad.h>
-#include<glfw/glfw3.h>
+#include<array>
+#include<glad/gl.h>
 #include<stb_image.h>
+#include"Platform/Window.hpp"
 #include"Util/Log.hpp"
 namespace MountainTunnel
 {
@@ -10,10 +11,10 @@ namespace MountainTunnel
 	private:
 
 	public:
-		Context(int major, int minor);
+		Context();
 		~Context();
 		Context(const MountainTunnel::Context&) = delete;
 		MountainTunnel::Context& operator=(const MountainTunnel::Context&) = delete;
-		void LoadGLLoader() const;
+		void LoadGLLoader(MountainTunnel::Window& window, int width, int height, std::string_view title);
 	};
 }

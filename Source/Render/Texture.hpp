@@ -2,7 +2,7 @@
 #include<string>
 #include<string_view>
 #include<cmath>
-#include<glad/glad.h>
+#include<glad/gl.h>
 #include<stb_image.h>
 #include"Util/Log.hpp"
 namespace MountainTunnel

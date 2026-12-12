@@ -5,9 +5,9 @@ MountainTunnel::Application::Application()
 }
 void MountainTunnel::Application::Initialize()
 {
-	_context = std::make_unique<MountainTunnel::Context>(4, 5);
-	_window = std::make_unique<MountainTunnel::Window>(640, 360, "MountainTunnel");
-	_context->LoadGLLoader();
+	_context = std::make_unique<MountainTunnel::Context>();
+	_window = std::make_unique<MountainTunnel::Window>();
+	_context->LoadGLLoader(*_window, 640, 360, "MountainTunnel");
 	std::string_view path = "Assets/Meshes/Quad.json";
 	std::ifstream file{ std::string(path)};
 	if (!file)
